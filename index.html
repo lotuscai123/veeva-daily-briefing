@@ -1,180 +1,150 @@
 <!DOCTYPE html>
 <html lang="zh-CN">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="format-detection" content="telephone=no">
-<meta name="description" content="Veeva 每日市场动态早讯 2026-11-28">
-<title>Veeva 每日市场动态早讯 | 2026-11-28</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="description" content="Veeva 每日市场动态早讯">
+<title>Veeva 每日市场动态早讯 | 2026年11月29日</title>
 <style>
-:root{
-  --bg:#f5f6f8; --card:#ffffff; --ink:#1f2328; --muted:#6a737d;
-  --line:#e6e8eb; --accent:#1a7f5a; --accent-soft:#eaf5f0;
-  --warn:#b45309; --warn-soft:#fff7ed;
-  --shadow:0 1px 3px rgba(16,24,40,.06),0 6px 20px rgba(16,24,40,.05);
+:root {
+  --primary: #6b4c9a;
+  --primary-light: #f3effa;
+  --text: #2b2b2b;
+  --text-soft: #5a5a5a;
+  --bg: #f5f5f7;
+  --card: #ffffff;
+  --border: #e6e6ea;
+  --accent: #a0522d;
 }
-*{box-sizing:border-box;}
-html{-webkit-text-size-adjust:100%;}
-body{
-  margin:0; background:var(--bg); color:var(--ink);
-  font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
-  font-size:16px; line-height:1.75; -webkit-font-smoothing:antialiased;
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans SC", sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.75;
+  font-size: 16px;
 }
-.wrap{max-width:760px; margin:0 auto; padding:16px 14px 56px;}
-.card{background:var(--card); border:1px solid var(--line); border-radius:14px; box-shadow:var(--shadow); padding:20px 18px;}
-h1{font-size:23px; line-height:1.4; margin:0 0 6px; letter-spacing:.2px;}
-h2{
-  font-size:19px; margin:34px 0 12px; padding:10px 14px; border-radius:10px;
-  background:var(--accent-soft); border-left:4px solid var(--accent); color:#12483a;
+.container { max-width: 720px; margin: 0 auto; padding: 16px 14px 40px; }
+header.page-head {
+  background: linear-gradient(135deg, #4b2e83 0%, #6b4c9a 60%, #8a63b8 100%);
+  color: #fff; border-radius: 14px; padding: 22px 18px; margin-bottom: 14px;
 }
-h3{font-size:17px; margin:22px 0 10px; color:#12483a; border-bottom:1px dashed var(--line); padding-bottom:6px;}
-p{margin:10px 0;}
-strong{color:#111; font-weight:600;}
-blockquote{
-  margin:14px 0; padding:10px 14px; background:var(--warn-soft);
-  border-left:4px solid var(--warn); border-radius:8px; color:#7c2d12; font-size:14.5px;
+header.page-head h1 { font-size: 21px; line-height: 1.4; margin-bottom: 8px; }
+header.page-head .meta { font-size: 13px; opacity: .85; }
+.disclaimer {
+  font-size: 12.5px; color: var(--text-soft); background: #fff8ec;
+  border-left: 3px solid #e0a458; border-radius: 6px; padding: 8px 12px; margin-bottom: 14px;
 }
-blockquote p{margin:4px 0;}
-ul,ol{padding-left:22px; margin:10px 0;}
-li{margin:6px 0;}
-a{color:#0b6bcb; text-decoration:none; word-break:break-all; border-bottom:1px solid rgba(11,107,203,.25);}
-hr{border:0; border-top:1px solid var(--line); margin:26px 0;}
-p.src{color:var(--muted); font-size:13px; line-height:1.7; margin:2px 0 16px;}
-p.src a{border-bottom:none; color:#4a7fb5;}
-span.src{display:inline-block; width:100%; color:var(--muted); font-size:13px; line-height:1.7; margin-top:2px;}
-span.src a{border-bottom:none; color:#4a7fb5;}
-code{background:#f2f4f7; padding:1px 5px; border-radius:4px; font-size:13px;}
-.footer{margin-top:28px; text-align:center; color:var(--muted); font-size:12.5px;}
-.topbar{display:flex; align-items:center; gap:8px; font-size:12.5px; color:var(--muted); margin-bottom:12px;}
-.dot{width:8px;height:8px;border-radius:50%;background:var(--accent);}
-@media (max-width:480px){
-  body{font-size:15.5px;}
-  .wrap{padding:10px 10px 40px;}
-  .card{padding:16px 13px; border-radius:12px;}
-  h1{font-size:20px;}
-  h2{font-size:17px;}
-  a{font-size:13.5px;}
+.window-note {
+  font-size: 13px; color: var(--text-soft); background: var(--card);
+  border: 1px solid var(--border); border-radius: 10px; padding: 10px 14px; margin-bottom: 16px;
 }
-@media print{
-  body{background:#fff;} .card{border:0; box-shadow:none;} h2{background:#f2f7f5;}
+h2 {
+  font-size: 18.5px; margin: 26px 0 12px; padding: 10px 14px;
+  background: var(--primary-light); border-left: 4px solid var(--primary);
+  border-radius: 8px; color: #3d2a63;
+}
+h3 { font-size: 16px; margin: 16px 0 8px; color: #3d2a63; }
+p { margin: 10px 0; word-break: break-word; }
+strong { color: #1a1a1a; }
+blockquote {
+  margin: 12px 0; padding: 10px 14px; background: var(--card);
+  border-left: 4px solid #cbd0dc; border-radius: 8px; color: var(--text-soft); font-size: 14px;
+}
+hr { border: none; border-top: 1px dashed var(--border); margin: 22px 0; }
+a { color: var(--primary); text-decoration: none; border-bottom: 1px dotted rgba(107,76,154,.5); word-break: break-all; }
+a:active { background: rgba(107,76,154,.08); }
+.card-fallback { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 4px 16px; margin-bottom: 6px; }
+.veeva-box {
+  background: var(--card); border: 1.5px solid var(--primary); border-radius: 14px;
+  padding: 6px 16px; margin: 8px 0 10px;
+}
+.veeva-box h2 { background: transparent; border: none; padding: 6px 0 0; margin-top: 10px; }
+footer {
+  margin-top: 28px; text-align: center; font-size: 12.5px; color: #9a9aa2;
+  border-top: 1px solid var(--border); padding-top: 16px;
+}
+@media (min-width: 721px) {
+  .container { padding: 28px 20px 60px; }
+  header.page-head h1 { font-size: 24px; }
 }
 </style>
 </head>
 <body>
-<div class="wrap">
-  <div class="topbar"><span class="dot"></span><span>Veeva Daily Briefing · 生成于 2026-11-28 08:02 (GMT+8)</span></div>
-  <div class="card">
-<h1>Veeva 每日市场动态早讯 | 2026年11月28日 周六</h1>
+<div class="container">
+<div class="card-fallback">
+<h1>Veeva 每日市场动态早讯 | 2026年11月29日 周日</h1>
 <p><em>本内容由AI自动搜集整理，仅供内部参考</em></p>
 <blockquote>
-<p>📅 时间窗口：近24小时（2026-11-27 07:58 至 2026-11-28 07:58，GMT+8）｜MNC 仅覆盖 17 家授权企业｜竞争对手仅覆盖 6 家</p>
+<p>时间窗口：2026年11月28日 08:00 — 11月29日 08:00（严格24小时）。今日为周日，行业首发新闻相对稀疏，不足5条的板块如实标注，不凑数。</p>
 </blockquote>
 <hr />
-<h2>🏛️ 一、政策与监管</h2>
-<p><strong>1. 第十二批国采 31 省执行时间明确，规则持续加码「反内卷」</strong><br />
-赛柏蓝梳理第十二批国采落地节奏：31省执行时间公布，采购需求首次落实到具体厂牌；规则延续「双锚点」设计，申报价低于第二锚点则首年带量比例按0%计算；国家医保局副局长施子海重申「畸高价要出局、畸低价不带量」，并强调集采中选企业检查和品种抽检两个「全覆盖」。中选企业因断供或质量问题被取消资格时，医疗机构可优先选取日均治疗费用较低的中选药品。 <span class="src">来源：<a href="https://www.phirda.com/artilce_44349.html?module=trackingCodeGenerator">赛柏蓝/中国医药创新促进会</a></span></p>
-<p><strong>2. 北京发布「十五五」药品安全及高质量发展规划：五年新增创新药械 85 个以上</strong><br />
-北京市药监局发布规划框架：未来五年累计新增创新药械85个以上，重点支持细胞与基因治疗、脑机接口、医用机器人等前沿领域；第二类医疗器械首次注册审评平均用时压缩至30个工作日以内；推进罕见病药品保障先行区建设与临床急需药品进口，零售药店连锁化率将提高到90%。 <span class="src">来源：<a href="https://www.phirda.com/artilce_44346.html?module=trackingCodeGenerator">北京日报/中国医药创新促进会</a></span></p>
-<p><strong>3. 北京手术机器人收费「3档分层」全部纳入医保报销，全国首创</strong><br />
-北京市医保局介绍：按导航、参与执行、精准执行3档分层设置收费项目并全部纳入医保报销，其中导航类、参与执行类为全国首次纳入；精准执行类覆盖胰十二指肠切除、甲状腺全切除等9类高难度手术适应证。北京还将全国率先开展创新医疗技术价格预立项试点，对进入临床研究的新技术提前明确政策指引。 <span class="src">来源：<a href="https://www.phirda.com/artilce_44346.html?module=trackingCodeGenerator">北京日报/中国医药创新促进会</a></span></p>
-<p><strong>4. 北京首创手术机器人融资租赁平台，降低医院购置门槛</strong><br />
-北京市卫健委披露：全国首创手术机器人融资租赁平台已落地，积水潭、安贞等10家医疗机构完成16台手术机器人租赁入院，另有13台有序推进；安贞医院开展「机器人+医疗」29个全场景试点。 <span class="src">来源：<a href="https://www.phirda.com/artilce_44346.html?module=trackingCodeGenerator">北京日报/中国医药创新促进会</a></span></p>
-<h2>🌍 二、跨国药企（MNC）</h2>
-<p><strong>1. GSK 1类新药利奈昔巴特在华获批，用于 PBC 胆汁淤积性瘙痒</strong><br />
-11月26日国家药监局批准 GSK 1类创新药利奈昔巴特（乐纳韦/Lynavoy）在华上市，用于治疗成人原发性胆汁性胆管炎（PBC）患者的胆汁淤积性瘙痒。该药为回肠胆汁酸转运蛋白（IBAT）抑制剂，2026年3月已在美国获批，GSK 与 Alfasigma 的全球授权交易总额达6.9亿美元。 <span class="src">来源：<a href="https://www.phirda.com/artilce_44345.html?module=trackingCodeGenerator">GBIHealth/中国医药创新促进会</a></span></p>
-<p><strong>2. GSK×中国生物制药：同类首创乙肝功能性治愈疗法贝普若韦生在华获批</strong><br />
-11月27日 NMPA 批准中国生物制药与 GSK 合作开发的慢性乙肝同类首创功能性治愈疗法贝普若韦生钠注射液（贺舒可）上市，联合核苷（酸）类似物用于慢性乙肝病毒感染的功能性治愈。该药为反义寡核苷酸（ASO），B-Well 1/2两项III期合并数据显示 HBsAg≤3000 IU/mL 人群功能性治愈应答率19%，HBsAg≤1000 IU/mL 人群达26%。正大天晴负责中国内地进口、分销与推广，GSK 持续作为上市许可持有人。 <span class="src">来源：<a href="https://www.phirda.com/artilce_44345.html?module=trackingCodeGenerator">GBIHealth/中国医药创新促进会</a></span></p>
-<p><strong>3. 拜耳拟投资 5 亿欧元在北京建设医药产品供应中心</strong><br />
-GBIHealth 报道，拜耳拟投资5亿欧元在北京建设医药产品供应中心，进一步加码在华供应链布局。 <span class="src">来源：<a href="https://www.phirda.com/artilce_44345.html?module=trackingCodeGenerator">GBIHealth/中国医药创新促进会</a></span></p>
-<h2>🧬 三、中国 Biotech</h2>
-<p><strong>1. 丽珠医药近10亿元引进的泽普拉生获批上市，P-CAB 赛道再添一员</strong><br />
-11月27日丽珠医药宣布枸橼酸泽普拉生（JP-1366）获批上市，用于反流性食管炎。该药为创新钾离子竞争性酸阻滞剂（P-CAB），最初由韩国 Onconic Therapeutics 开发，丽珠2023年以1500万美元首付款加最高1.125亿美元技术转移及里程碑费引进大中华区权益。III期头对头研究证实其8周黏膜愈合率非劣于耐信®。国内此前已有6款P-CAB获批。 <span class="src">来源：<a href="https://www.phirda.com/artilce_44343.html?module=trackingCodeGenerator">丁香园Insight数据库/中国医药创新促进会</a></span></p>
-<p><strong>2. 恒瑞医药：前三季度创新药销售收入 138.71 亿元，同比增长 17.05%</strong><br />
-11月27日恒瑞医药披露，前三季度创新药销售收入138.71亿元，同比增长17.05%，占药品销售收入比重提升至64.59%；公司已有4款创新药获美国FDA快速通道资格认定、6款获孤儿药资格认定，多项创新药正推进欧美注册申请。 <span class="src">来源：<a href="https://quote.eastmoney.com/sh600276.html">东方财富</a> | <a href="https://gu.qq.com/resources/shy/news/detail-v2/index.html?t=1#/index?_tentrees_trans=0&amp;id=SN2026112717531794e552ac">格隆汇</a></span></p>
-<p><strong>3. 英矽智能（03696.HK）NLRP3 抑制剂 ISM8969/HT-001 获 NMPA 临床批准，用于帕金森病</strong><br />
-英矽智能宣布与深圳恒泰生物联合开发的创新口服 NLRP3 抑制剂 ISM8969/HT-001 获国家药监局临床试验批准，用于帕金森病治疗；该药此前已于2026年6月在澳大利亚完成I期首例给药，此次批准标志着中澳两地临床并行评估正式启动。 <span class="src">来源：<a href="https://www.gmt8press.com/flash/detail/1493176">智通财经/GMT Eight</a></span></p>
-<p><strong>4. 石药集团重组带状疱疹疫苗 SYS6052 获美国 FDA 临床试验批准</strong><br />
-石药集团公告，其1类预防用生物制品重组带状疱疹疫苗（SYS6052）获 FDA 批准在美国开展相关临床研究；该产品此前已于2026年7月获 NMPA 批准在国内开展临床试验。 <span class="src">来源：<a href="https://www.gmt8press.com/flash/detail/1535587">智通财经/GMT Eight</a></span></p>
-<h2>📈 四、资本市场</h2>
-<p><strong>1. A股创新药板块单日大涨 6%，博腾股份 20% 涨停</strong><br />
-11月27日A股创新药板块（02131362）收盘941.06点，单日上涨6.00%，成交额693.59亿元；博腾股份20%涨停，百济神州-A涨6.28%，药明康德涨4.76%，恒瑞医药涨3.21%，昭衍新药、通化金马等涨停。 <span class="src">来源：<a href="https://quote.eastmoney.com/sh600276.html">A股行情数据</a></span></p>
-<p><strong>2. 港股创新药基金净值大涨：恒生港股通创新药 ETF 单日 +5.81%</strong><br />
-易方达恒生港股通创新药ETF（159316）11月27日净值上涨5.81%，前十大重仓包括石药集团、百济神州、康方生物、信达生物、中国生物制药等；中银创新医疗混合A同日净值上涨5.98%。 <span class="src">来源：<a href="https://finance.sina.com.cn/money/fund/aiassistant/jzyd/2026-11-28/doc-inkaftxn7486794.shtml">新浪财经</a> | <a href="https://finance.sina.cn/2026-11-28/detail-inkafprq7578178.d.html">新浪财经</a></span></p>
-<p><strong>3. 恒瑞医药、复星医药同步回购：药企回购潮延续</strong><br />
-恒瑞医药11月27日回购2万股A股（94.33万元，拟用于员工持股计划）；复星医药11月27日回购A股112.58万股（约2407万元）及H股77.6万股，合计约190万股。产业资本持续释放估值底部信号。 <span class="src">来源：<a href="https://gu.qq.com/resources/shy/news/detail-v2/index.html?t=1#/index?_tentrees_trans=0&amp;id=SN2026112717531794e552ac">格隆汇</a> | <a href="https://finance.sina.com.cn/realstock/company/sh600196/bc.shtml">新浪财经</a></span></p>
-<p><strong>4. 白云山控股子公司广州医药挂牌引战，募资上限提高至 60 亿元</strong><br />
-白云山公告控股子公司广州医药（主营医药批发零售，贡献集团约七成营收）正式挂牌引入战略投资者并定增，拟发行不超过约17.34亿股、募资不超60亿元，全部用于补充流动资金及偿还银行贷款；较7月预挂牌方案发行数量翻倍、募资上限提高30亿元，交易后白云山持股预计不低于53.23%。 <span class="src">来源：<a href="https://news.qq.com/rain/a/20261128A03X3B00">腾讯新闻/中国经营报</a></span></p>
-<h2>🤖 五、全球 AI TOP 5</h2>
-<p><strong>1. 中国AI「24小时六连发」：腾讯、蚂蚁、上海AI Lab、商汤、阿里、英伟达集体开源</strong><br />
-11月26-27日，五家中国团队加英伟达在24小时内放出六个开源权重/服务：商汤 SenseNova-RoboRSI-27B 正式版以34.7分登顶机器人仿真榜单 RoboDojo（超过 GPT-6 Astra）；蚂蚁 Ling-3.2-air 在 SWE-bench Pro 从26.40跃升至58.28；腾讯混元 DFly2 投机解码草稿模型使长上下文最高提速4.2倍；上海AI Lab 全双工语音模型 Sage-Interaction 响应时延1.29秒居首位；阿里 Wan2.7-Image、英伟达 Nemotron-Labs-Image-30B-A3B 生图模型同场竞技。同期路透报道称智谱 GLM-5.5 旗舰或推迟至2027年Q1，美国算力管制与防蒸馏收紧开始起效。 <span class="src">来源：<a href="https://www.toutiao.com/a7712983169040990754">今日头条</a> | <a href="https://aidaily.chiba.tw/">AI Daily</a></span></p>
-<p><strong>2. GPT-6 Astra 助力斯坦福量子重力理论突破</strong><br />
-斯坦福物理学家与 OpenAI 合作，利用 GPT-6 Astra 开发量子重力理论，产出83页论文（用光的路径描述量子层级重力），开发耗时数月、约4亿 token。若理论成立将提供研究黑洞与宇宙大爆炸初期的工具；论文目前为未经同行评审的预印本，物理学界仍有重大分歧。 <span class="src">来源：<a href="https://aidaily.chiba.tw/">AI Daily</a></span></p>
-<p><strong>3. Anthropic IPO 后股价回升，「AI 双巨头」格局显现</strong><br />
-Barron's 报道 Anthropic 上市后股价回升、市场估值改善；行业分析认为前沿竞争正收敛为 Anthropic 与 OpenAI 两强，OpenAI 转向以用量上限整合推动货币化，Anthropic 与 Salesforce 等企业的企业级代理合作成为新叙事支点。 <span class="src">来源：<a href="https://pharma.intelligence-synthesis.com/en/ai-news/2026-11-28-morning.html">AI Daily News</a></span></p>
-<p><strong>4. Liquid AI 发布 d1.3-ultra 决策模型，登顶 Decision Index v2.1</strong><br />
-Liquid AI 发布 d1.3-ultra，在 Decision Index v2.1 排名第一（评分76.4），新增排序、音频时间戳提取与校准行为，擅长扫描文件、表格与多语言内容处理。 <span class="src">来源：<a href="https://aidaily.chiba.tw/">AI Daily</a></span></p>
-<p><strong>5. MCP v2.6.0 紧急修复 8 个安全漏洞</strong><br />
-Model Context Protocol 服务器修补8个漏洞（含 Git LFS 权限提升与环境变量泄露），官方要求使用 MCP 的 Agent 开发者立即升级至 2026.11.27 版本；同日 llama.cpp 修复 CUDA NVFP4 量化内核越界读取问题。 <span class="src">来源：<a href="https://aidaily.chiba.tw/">AI Daily</a></span></p>
-<h2>🧠 六、AI 前沿技术</h2>
+<h2>一、政策与监管 🏛️</h2>
+<p><strong>近24h无重大首发新闻。</strong></p>
+<p>窗口期内（周六至周日早间）NMPA、国家医保局、CDE官网及主流媒体未见重大政策首发。近三日值得关注的前序动态：国家药监局核查中心「核查e站」于11月27日上线；新修订《药品管理法实施条例》确立处方药/非处方药双向转换机制。周末通常为政策静默期，建议关注周一（11月30日）官网更新。</p>
+<p>来源：<a href="https://www.cfdi.org.cn/">国家药监局核查中心</a></p>
+<hr />
+<h2>二、跨国药企 🌐</h2>
+<p><strong>1. GSK「贝普若韦生钠」在华获批：全球首个乙肝功能性治愈药落地中国</strong>
+国家药监局批准GSK的贝普若韦生钠（Bepirovirsen，ASO反义疗法）上市，为全球首个以功能性治愈为获批终点的慢性乙肝药物；中国亚组24周功能性治愈率达24%，优于聚乙二醇干扰素α且副作用更低。该产品将由正大天晴在华商业化，高盛测算其中国峰值年销售额可达50亿元，但已错过2026版医保目录准入时机，定价与市场教育将是关键看点。 来源：<a href="https://gu.qq.com/resources/shy/news/detail-v2/index.html?t=1#/index?_tentrees_trans=0&amp;id=SN20261128204756a4bdedd4">腾讯自选股/健识局</a></p>
+<p><strong>近24h其余17家MNC（阿斯利康/辉瑞/诺华/默沙东/礼来等）无重大在华首发新闻。</strong>（辉瑞伏立康唑儿科适应症获批等消息无法确认为24小时内首发，不予收录）</p>
+<hr />
+<h2>三、中国Biotech 🧬</h2>
+<p><strong>近24h无重大首发新闻。</strong></p>
+<p>周末窗口期内，百济神州、信达生物、康方生物、科伦博泰等头部Biotech未见重大IND、临床数据读出或BD首发。背景提示：2026年至今中国创新药License-out总金额已达943亿美元（同比+80.8%），首付款55亿美元（同比+124.2%），行业处于「全球注册+商业化兑现」阶段，关注下周WCLC/ESMO后的数据读出窗口。 来源：<a href="https://www.aigupiao.com/dynamic/detail/5846540">AIGUPAIU产业观察</a></p>
+<hr />
+<h2>四、资本市场 📈</h2>
+<p><strong>1. 纽脉医疗撤回科创板IPO，触发创始人回购条款</strong>
+上交所11月27日终止对上海纽脉医疗科创板IPO审核（公司及保荐人中信证券主动撤回，11月29日媒体详细报道）。这家心脏瓣膜器械企业在首款国产球扩瓣放量初期放弃募资13.64亿元的计划，三年累亏近6亿元，并触及与外部投资方约定的创始人回购条款恢复条件。 来源：<a href="https://finance.sina.com.cn/roll/2026-11-29/doc-inkaiwws4440696.shtml">新浪财经</a></p>
+<p><strong>2. 全球大药企竞逐Biotech资产：年内交易总额创纪录达4440亿美元</strong>
+1-9月全球药企License-in/技术授权与并购交易总额达4030亿美元，叠加赛诺菲410亿美元收购Insmed，年内总额已达4440亿美元创历史纪录；专利悬崖（未来数年约3000亿美元药品销售面临仿制药冲击）与研发成功率下滑（Ⅲ期成功率降至56%）是核心驱动力，中国创新药企成为大药企重要的外部管线来源。 来源：<a href="https://biz.chosun.com/en/en-science/2026/11/29/ZH373L34FFDHLFJ4YD7JFXXG6U">朝鲜Biz</a></p>
+<p><strong>3. 上一交易日（11月27日周五）行情回顾：A股医药大涨，创新药指数+6%</strong>
+周五A股医药生物板块+4.85%、创新药指数+6.00%、上证指数+3.73%；港股恒指+2.11%，康方生物+7.59%、信达生物+6.19%、复星医药A股+2.98%并推进2.5-5亿元回购、荣昌生物+8.95%持续回购。周末无交易，周一关注涨势延续性。 来源：<a href="https://www.aigupiao.com/dynamic/detail/5846540">AIGUPAIU</a> | <a href="https://finance.sina.com.cn/realstock/company/sh600196/nc.shtml">新浪财经</a></p>
+<hr />
+<h2>五、全球 AI TOP 5 🤖</h2>
+<p><strong>1. Anthropic向开发者开放Claude Code内部工作流与配置</strong>
+Anthropic公开其内部工作流的模型配置、提示词、设置说明、失败案例与限制，附说明文档，帮助开发者理解Agent工作流背后的逻辑，可直接用于基于Claude Code的开发参考。 来源：<a href="https://aidaily.chiba.tw/">AI Daily</a></p>
+<p><strong>2. Google Gemma 4 31B经4-bit量化可在单张24GB GPU运行</strong>
+开发者将30.7GB的Gemma 4 31B多模态推理模型量化至20.9GB，保留256K上下文与完整功能集，显著降低本地代码生成、文档分析与视觉推理的硬件门槛；该模型在Hugging Face下载量已超80万次。 来源：<a href="https://aidaily.chiba.tw/">AI Daily</a></p>
+<p><strong>3. Google Antigravity编排器支持混搭Gemini与Claude模型</strong>
+Google代理开发环境Antigravity新增独立的规划器/执行器模型选择，可自由组合Gemini与Claude并按阶段调整推理等级，供AI Pro/Ultra订阅用户通过配额控制节省高阶模型用量。 来源：<a href="https://aidaily.chiba.tw/">AI Daily</a></p>
+<p><strong>4. Sakana AI发布30B级推理模型Namazu Small，自称性能超越4倍参数量的NVIDIA模型</strong>
+该紧凑型推理模型基于NVIDIA开源模型构建，强化网络搜索与长文档理解，可部署于企业自有服务器，主打私有化与性价比。 来源：<a href="https://3qk7.com/en/daily-ai-news/2026-11-29">3qk7 AI Daily</a></p>
+<p><strong>5. 软银与OpenAI合作「自动补丁」服务推广至7000家企业</strong>
+据日经报道，软银与OpenAI将企业系统补丁近乎自动化的AI运维方案推广至7000家企业，加速企业级AI落地。 来源：<a href="https://dev.to/vuhung16au/japan-ai-llm-daily-briefing-nov-29-2026-3aba">Japan AI &amp; LLM Daily Briefing</a></p>
+<hr />
+<h2>六、AI前沿技术 💡</h2>
 <h3>A. 前沿技术</h3>
-<p><strong>1. Google Gemini 团队开源 16 行「研究 Skill」</strong><br />
-Google Gemini 团队在 DemoLab 开源结构化研究 Skill，仅需16行指令即可让 Coding Agent 自动搜索、筛选来源、生成带引用报告，测试评分超90%；支持 Antigravity、Claude Code、Cursor、Codex 等多款 Agent 环境。 <span class="src">来源：<a href="https://aidaily.chiba.tw/">AI Daily</a></span></p>
-<p><strong>2. AI 攻击框架 Cairn 11分钟内发现医疗影像软件零日漏洞</strong><br />
-AI 攻击框架 Cairn 仅11分钟就挖出医疗影像软件 MONAI Label 的零时差漏洞，AI 代理安全防护技术加速发展；同日 MCP 修补8个漏洞，Agent 工具权限边界问题被重新审视。 <span class="src">来源：<a href="https://aidaily.chiba.tw/">AI Daily</a></span></p>
-<p><strong>3. 2026 人工智能产业十大关键词发布：主线是「加速扩散」</strong><br />
-中国信通院联合发布2026 AI产业十大关键词，「模型自进化」「智能体工程化」位列前二；业界自进化探索集中于模型层（如 Anthropic「自动化弱到强研究员」）与智能体层（改 Harness）两条路径。 <span class="src">来源：<a href="https://www.ypxx.net/tech/5063902.shtml">中国药品招商信息网转载</a></span></p>
-<h3>B. 医药 AI</h3>
-<p><strong>1. 腾讯登上 Nature：AI 设计肥胖与癌症多肽</strong><br />
-腾讯 AI 设计的肥胖与癌症治疗多肽成果登上 Nature 论文，标志性事件是从「投药企」走向「做新药」——此前腾讯已于2026年2月公开完全由 AI 设计的新型短序列多肽 GLP-1 减肥药专利。 <span class="src">来源：<a href="https://pharma.intelligence-synthesis.com/en/ai-health/news/2026-11-28-morning.html">AI &amp; Healthcare Daily News</a> | <a href="https://gu.qq.com/resources/shy/news/detail-v2/index.html?t=1#/index?_tentrees_trans=0&amp;id=SN2026061210342798610765">腾讯新闻</a></span></p>
-<p><strong>2. 寻明生科登顶全球抗体从头设计评测，击败诺奖团队 Baker Lab</strong><br />
-A-Alpha Bio 公布 Atlas 抗体从头设计评测结果：成立三年的中国背景 AI 抗体公司寻明生科（Aureka Biotechnologies）总体命中率20.6%排名第一，强结合命中率12.4%（次高队伍仅3.3%），同场还包括2024年诺贝尔化学奖得主 Baker Lab/IPD、英伟达与诺和诺德团队；10个靶点全覆盖、6项第一。 <span class="src">来源：<a href="https://www.phirda.com/artilce_44344.html?module=trackingCodeGenerator">药时空/中国医药创新促进会</a></span></p>
-<p><strong>3. FDA 批准 DeepHealth AI 用于乳腺癌 5 年风险评估</strong><br />
-美国 FDA 批准 DeepHealth AI 基于 3D 乳腺 X 光影像估算五年乳腺癌风险；同期 RSNA 大会上 Hologic 支持的研究展示了 AI 驱动的乳腺筛查工作流优先级排序。 <span class="src">来源：<a href="https://pharma.intelligence-synthesis.com/en/ai-health/news/2026-11-28-morning.html">AI &amp; Healthcare Daily News</a></span></p>
-<p><strong>4. 日本首相要求明确 AI 在医疗中的使用范围</strong><br />
-日本首相要求澄清 AI 在医疗领域的适用边界，AI 医疗监管政策推进速度明显快于疗效证据积累，全球「AI 健康」监管正在从自愿承诺转向法定执行。 <span class="src">来源：<a href="https://pharma.intelligence-synthesis.com/en/ai-health/news/2026-11-28-morning.html">AI &amp; Healthcare Daily News</a></span></p>
-<h3>C. CRM / 商业化 AI</h3>
-<p><strong>1. Salesforce Agentforce ARR 超 15 亿美元、同比 +240%，与 Anthropic 推出 Claudeforce</strong><br />
-卖方研报披露：Salesforce FY2027 Q2 收入113亿美元（同比+11%），Agentforce ARR 超15亿美元、同比增长240%，Agentforce 与 Data 360 合计 ARR 近39亿美元；与 Anthropic 深化合作推出 Claudeforce，将 Claude 推理能力与 Salesforce 数据、工作流垂直整合，中金上调目标价52%至304美元。销售与客服席位约5%已升级至高端版本，溢价60%-80%。 <span class="src">来源：<a href="https://gu.qq.com/resources/shy/news/detail-v2/index.html#/?id=res841498528253">中金研报</a> | <a href="https://gu.qq.com/resources/shy/news/detail-v2/index.html#/?id=res848856134691">国泰海通研报</a></span></p>
-<p><strong>2. Salesforce 携手阿里云共探 AI Agent 进入销售与服务运营</strong><br />
-2026云栖大会专题论坛上，Salesforce 与阿里云及蔡司光学、施乐辉（Smith+Nephew）、建霖家居等企业探讨 AI 如何依托可信客户数据、业务流程与权限体系走进销售、服务和运营一线——制造业与医疗企业客户开始规模化实践人机协作。 <span class="src">来源：<a href="https://www.fxiaoke.com/crm/information-102584.html">Salesforce/云栖大会</a></span></p>
-<p><strong>3. 纷享销客 Agentic CRM：AI 抽取合同条款、回款节点前置预警</strong><br />
-国内 CRM 厂商纷享销客宣传其自研 ShareHive 蜂巢 AgentOS，将 AI 能力嵌入订单管理业务对象：AI 抽取合同条款匹配审查规则、按合同节点跟踪回款计划并前置预警异常、开票-回款-核销闭环。 <span class="src">来源：<a href="https://www.fxiaoke.com/crm/information-102584.html">纷享销客</a></span></p>
-<h2>⚔️ 七、竞争对手动态</h2>
-<p><strong>1. IQVIA：R&amp;D 净新订单 32 亿美元创新高，积压订单 326 亿美元</strong><br />
-市场分析披露 IQVIA 最新季报数据：R&amp;D 净新订单创纪录达32亿美元，合同积压约326亿美元；季度收入同比增约8%，调整后 EPS 双位数增长，全年营收/EBITDA/EPS 指引全线上调，并持续向大型药企客户扩展 AI 赋能服务。11月27日 IQV 收报249.39美元（-0.69%）。 <span class="src">来源：<a href="https://tickeron.com/blogs/azta-s-43-year-to-date-rise-vs-iqv-s-steady-momentum-in-healthcare-services-48920">Tickeron</a> | <a href="https://quote.eastmoney.com/sz002821.html?from=classic&amp;eventcode=Web_quote_entrance1&amp;ivk_sa=1024320u">股票行情</a></span></p>
-<p><strong>2. Salesforce：Agentforce 商业化斜率陡峭，Anthropic 合作成股价核心催化</strong><br />
-详见「CRM/商业化AI」子栏——Agentforce ARR 同比+240%、Claudeforce 发布，市场提前定价 AI 带动客单价值提升，但研报亦提示实际商业化落地有待观望；11月27日 CRM 收报198.21美元（+0.51%），年内跌幅仍近25%。 <span class="src">来源：<a href="https://gu.qq.com/resources/shy/news/detail-v2/index.html#/?id=res841498528253">中金研报</a> | <a href="https://quote.eastmoney.com/sz002821.html?from=classic&amp;eventcode=Web_quote_entrance1&amp;ivk_sa=1024320u">行情数据</a></span></p>
-<p><strong>3. 太美医疗：近24h无重大首发新闻。</strong></p>
-<p><strong>4. Medidata：近24h无重大首发新闻。</strong></p>
-<p><strong>5. 腾讯健康NGES：近24h无重大首发新闻</strong>（腾讯 AI 设计多肽登 Nature 属 AI Lab/医药AI范畴，已归入 B 子栏）。</p>
-<p><strong>6. 脉络洞察：近24h无重大首发新闻。</strong></p>
-<h2>💊 八、Veeva 动态</h2>
-<p><strong>1. VEEV 收报 271.60 美元，12月3日财报临近</strong><br />
-Veeva Systems（NYSE:VEEV）11月27日收报271.60美元（-0.11%），盘后272.68美元；市值约440亿美元，6个月涨幅71.37%，52周区间148.05-325.99美元。下一次财报日期为2026年12月3日，预计届时将披露最新订阅收入、AI 产品进展与中国区业务情况。 <span class="src">来源：<a href="https://it.finance.yahoo.com/quote/VEEV/">Yahoo Finance</a> | <a href="https://www.benzinga.com/quote/VEEV/report">Benzinga</a></span></p>
-<p><strong>2. 2026 Veeva 中国商务峰会回顾：逾400位嘉宾共探 Agentic Commercial™</strong><br />
-官方渠道发布峰会60秒回顾视频：2026 Veeva 中国商务峰会于上海举办，逾400位嘉宾出席，主题聚焦 Agentic Commercial™——以 AI 构建贯穿商业全流程的智能体系，把「记录」与「看清」沉淀为组织决策与行动的依据。 <span class="src">来源：<a href="https://it.finance.yahoo.com/quote/VEEV/">Veeva官方社媒</a></span></p>
-<p><strong>3. Veeva China CRM + Veeva Ultra HCP：原生集成打通系统与数据</strong><br />
-Veeva 推广内容强调 China CRM 与 Ultra HCP 原生集成，让 HCP 洞察更深入、行动建议更有依据；Veeva 中国区总经理丁晓枫在 DPIS 2026 发表「AI 重塑医药营销」主题演讲，覆盖 MLR 审核、智能拜访、新药上市与药企转型方向。 <span class="src">来源：<a href="https://it.finance.yahoo.com/quote/VEEV/">Veeva官方社媒</a></span></p>
+<p><strong>Meta个人AI智能体Muse进入英国，部分餐厅与亚马逊抵制AI代订</strong>
+Meta将个人AI代理Muse从美国扩展至英国，AI代替用户预订引发商家担忧，部分餐厅转向仅电话订位，亚马逊也采取类似限制措施——AI Agent商业化中的「代理权限」争议浮出水面。 来源：<a href="https://3qk7.com/en/daily-ai-news/2026-11-29">3qk7 AI Daily</a></p>
+<p><strong>韩国GS集团东海岸1.2GW AI数据中心动工</strong>
+韩国大型工程中首个GW级AI数据中心在江原道东海岸开工，主权算力基础设施竞赛持续升温。 来源：<a href="https://3qk7.com/en/daily-ai-news/2026-11-29">3qk7 AI Daily</a></p>
+<h3>B. 医药AI</h3>
+<p><strong>腾讯AI首登《自然》主刊：ORIDTP从头设计双靶点多肽，平台开放至腾讯健康BioNexus</strong>
+腾讯生命科学实验室ORIDTP平台实现对代谢（GLP-1R/GCGR）与肿瘤免疫（PD-1/CTLA-4）双靶点多肽的从头设计，15条合成多肽中8条成功阻断双免疫检查点、3条在荷瘤小鼠中显效；源代码开源（GitHub/Zenodo），并已部署至腾讯健康BioNexus生命科学AI工作台向科研社区开放——继7月登《细胞》后再下一城。 来源：<a href="https://news.qq.com/rain/a/20261129A000N900">腾讯新闻</a></p>
+<p><strong>北京大学第三医院发布脊柱磁共振「一扫多查」智能体</strong>
+一次MRI检查可系统分析多个脊柱节段、自动识别76种疾病并辅助生成结构化报告，报告撰写效率提升56%，已融入医院AI PACS流程。 来源：<a href="https://www.jksb.com.cn/index.php?a=show&amp;catid=788&amp;id=259204&amp;m=wap">健康时报网</a></p>
+<h3>C. CRM/商业化AI</h3>
+<p><strong>近24h无重大首发新闻。</strong>（Salesforce Agentforce、纷享销客Agentic CRM等厂商24h内无新发布；上周末Morgan Stanley下调Salesforce评级至「中性」、目标价287→185美元的消息未确认发布时间，暂不收录正文）</p>
 <hr />
-<h2>⚡ Veeva 关注板块（Actionable Insights）</h2>
-<ol>
-<li>
-<p><strong>MNC 在华「获批+投资」双热：跟单切入点打开。</strong> GSK 一周内两款新药在华获批（含首个乙肝功能性治愈疗法）、拜耳拟投5亿欧元建北京供应中心——MNC 对华承诺叙事升温。建议：针对在华 MNC 客户准备「新药上市加速期×China CRM/Ultra HCP 数据打通」的联合价值叙事，锚定 MAAP（Multichannel Activation &amp; Analytics Platform）场景，48小时内可对接市场部物料更新。</p>
-</li>
-<li>
-<p><strong>Salesforce Agentforce ARR +240% 形成「Agentic」话术压力：以差异化应对。</strong> 竞品正以 Claudeforce/Agentforce 抢占「AI 销售」心智，但其在生命科学垂直场景（合规审批、MLR、HCP 数据）深度有限。建议：本周内整理「通用 Agentic CRM vs 生命科学专用 Agentic Commercial」对比弹药（引用 Veeva 中国商务峰会案例），供销售团队在客户异议场景使用。</p>
-</li>
-<li>
-<p><strong>集采与医保精细化倒逼国产药企商业化转型：国产创新药企是增量客户池。</strong> 第十二批国采「双锚点+厂牌报量」落地、北京创新医疗价格预立项试点推出，仿制药利润收窄加速药企向创新药与精准商业化转型。建议：面向恒瑞、中生、丽珠等当日高活跃客户的客户成功团队，梳理「创新药上市即放量」的数据与流程支撑方案（Evidence in, Insights out）。</p>
-</li>
-<li>
-<p><strong>Veeva 财报倒计时（12月3日）：中国区叙事预演。</strong> 财报前一周，市场将关注 Vault CRM 迁移进度与 AI 产品（Falcon、Agentic CRM）商业化数据。建议：提前准备中国区亮点素材（峰会400+嘉宾、Ultra HCP 集成进展），财报次日第一时间跟进内外部传播口径。</p>
-</li>
-</ol>
+<h2>七、竞争对手 🔍</h2>
+<p><strong>1. 腾讯健康：BioNexus生命科学AI工作台开放ORIDTP平台</strong>
+腾讯AI从头设计双靶点多肽成果登《自然》主刊，ORIDTP源代码与模型权重全面开源，并直接部署至腾讯健康BioNexus工作台向科研社区免费开放——腾讯健康正从「营销流量平台」向「生命科学AI基础设施」延伸能力边界。 来源：<a href="https://news.qq.com/rain/a/20261129A000N900">腾讯新闻</a></p>
+<p><strong>IQVIA / Salesforce / 太美医疗 / Medidata / 脉络洞察：近24h无重大首发新闻。</strong>（IQVIA「2026全球药品使用趋势」「2026全球医药研发展望」系列内容营销稿件在窗口期后仍在传播，未确认首发时间，暂不收录）</p>
 <hr />
-<p><em>报告生成时间：2026-11-28 08:00 (GMT+8) | 数据窗口：近24小时 | AI 自动搜集整理，内容以原始来源为准</em></p>
-    <div class="footer">本内容由 AI 自动搜集整理，仅供内部参考</div>
-  </div>
+<h2>八、Veeva 🟣</h2>
+<p><strong>近24h无重大首发新闻。</strong></p>
+<p>窗口期内Veeva Systems无财报、产品发布、并购或中国区签约等重大首发动态。近期可参考背景：Veeva China CRM + Veeva Ultra HCP原生集成持续推广；2025 Veeva Heroes展示了辉瑞中国（CRM+Network+主数据联动、PIPL合规数字营销闭环）与强生创新制药（CRM迁移）在华落地案例。 来源：<a href="https://www.veeva.com/china/">Veeva中国官网</a></p>
+<hr />
+<div class="veeva-box"><h2>⚡ Veeva关注板块</h2>
+<p><strong>1. 抓住GSK乙肝「治愈级」新药的商业化启动窗口。</strong> 全球首个乙肝功能性治愈药获批、由正大天晴操盘中国商业化，错过医保目录意味着其将重投入患者教育与直销/零售渠道管理——正是China CRM与Agentic Commercial方案切入的典型场景（新特药渠道+患者全程管理）。建议本周内锁定正大天晴商业化团队触达计划。</p>
+<p><strong>2. 警惕腾讯健康向「生命科学AI基础设施」下探。</strong> ORIDTP登Nature主刊+BioNexus工作台免费开放，标志着互联网大厂正以「科研AI平台」为跳板切入药企研发与循证场景，与Veeva「Evidence in, Insights out」愿景正面相遇。建议内部评估差异化叙事：合规级数据治理（PIPL/GxP）仍是Veeva护城河，可快速产出对比观点内容。</p>
+<p><strong>3. MNC并购潮创纪录带来系统整合商机。</strong> 年内4440亿美元交易额（赛诺菲410亿美元收购Insmed等）意味着大量并购后商业化系统统一、数据迁移与合规整合需求，Veeva全球并购整合案例库可作为对China团队有借鉴意义的销售弹药。</p>
+<p><strong>4. AI模型快速降本利好Agentic Commercial落地。</strong> Gemma 4 31B可跑单卡24GB GPU、Anthropic开放Agent工作流方法论、厂商竞争使推理成本持续下降——药企内部部署合规AI Agent（代表管理、内容合规审查、HCP洞察）的技术门槛与成本正快速降低，Veeva中国可借势推进Agentic CRM试点客户沟通。</p>
+<hr />
+<p><em>数据窗口：2026-11-28 08:00 — 2026-11-29 08:00（UTC+8）| 生成时间：2026-11-29 08:00</em></p></div>
+</div>
+<footer>Veeva 每日医药早报 · 由 AI 自动生成于 2026-11-29</footer>
 </div>
 </body>
 </html>
